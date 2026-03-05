@@ -1,0 +1,22 @@
+# .env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Model artifacts (large files)
+models/*.joblib
+models/plots/
+
+# Data
+data/processed/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
